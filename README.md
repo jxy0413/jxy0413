@@ -1,127 +1,82 @@
-<h1 align="center">Xiangyu Jia | 贾相宇</h1>
+<img src="./assets/cover.jpg" width="100%" alt="Xiangyu Jia (贾相宇) · Ph.D. student at Beijing Forestry University · Earth observation">
 
-<p align="center">
-Ph.D. Student, Beijing Forestry University<br/>
-Remote Sensing Change Detection · Multimodal Large Language Models · Geospatial Big Data
-</p>
+[Academic homepage](https://jxy0413.github.io/) &nbsp;·&nbsp; [ORCID](https://orcid.org/0009-0009-0328-6319) &nbsp;·&nbsp; [jia_xiangyu@bjfu.edu.cn](mailto:jia_xiangyu@bjfu.edu.cn) &nbsp;·&nbsp; **[中文版](./README.zh-CN.md)**
 
-<p align="center">
-  <a href="https://github.com/jxy0413"><img src="https://img.shields.io/badge/GitHub-jxy0413-181717?style=flat-square&logo=github" alt="GitHub"/></a>
-  <a href="mailto:jia_xiangyu@bjfu.edu.cn"><img src="https://img.shields.io/badge/BJFU-jia__xiangyu@bjfu.edu.cn-228B22?style=flat-square&logo=gmail&logoColor=white" alt="BJFU Email"/></a>
-  <a href="mailto:jiaxiangyu@meituan.com"><img src="https://img.shields.io/badge/Meituan-jiaxiangyu@meituan.com-FF6103?style=flat-square&logo=gmail&logoColor=white" alt="Meituan Email"/></a>
-  <a href="https://jxy0413.github.io"><img src="https://img.shields.io/badge/Academic_Homepage-jxy0413.github.io-0c6b55?style=flat-square&logo=githubpages&logoColor=white" alt="Academic Homepage"/></a>
-</p>
+I study **language-guided change detection** in remote sensing. In the example above, [Change-LISA](https://doi.org/10.1109/TGRS.2026.3684817) compares two images of the same site and follows the instruction *“Segment newly constructed buildings”*. The red mask shows its prediction (Fig. 5a).
 
----
+> **Latest** · [TreeSegFormer3D](https://doi.org/10.1109/JSTARS.2026.3758102), our work on individual tree segmentation in forest LiDAR data, was accepted by **IEEE JSTARS**.
 
-## Research Profile
+## Selected publications
 
-I am a Ph.D. student at Beijing Forestry University, working at the intersection of remote sensing, multimodal learning, and scalable geospatial data systems. My current research focuses on language-guided remote sensing change detection, instruction-conditioned segmentation, and efficient neural architectures for high-resolution Earth observation.
-
-My background combines academic research with industry experience at Meituan and Ant Group, with an emphasis on large-scale data processing, applied AI systems, and remote sensing interpretation.
-
-## Research Interests
-
-- Remote sensing change detection and land-surface dynamics monitoring
-- Vision-language reasoning and instruction-conditioned segmentation
-- Multimodal large language models for Earth observation
-- Lightweight neural networks for high-resolution remote sensing imagery
-- Big data storage, indexing, and analytics for forest ecological monitoring
-
-## Education
-
-| Period | Program | Institution |
-| --- | --- | --- |
-| 2025-2029 | Ph.D. Student | Beijing Forestry University |
-| 2019-2022 | M.S. | Beijing Forestry University |
-| 2015-2019 | B.S. | Beijing Forestry University |
-
-## Professional Experience
-
-| Period | Organization | Focus |
-| --- | --- | --- |
-| 2025-Present | Meituan | Applied AI and large-scale data systems |
-| 2024-2025 | Ant Group | Data systems and intelligent applications |
-| 2022-2024 | Meituan | Big data engineering and applied analytics |
-
----
-
-## Selected Publications
-
-### HazeGroupNet: Dual-Cue Residual Calibration for Native Receptive-Field Groups in Remote Sensing Image Dehazing
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/jxy0413/HazeGroupNet/master/assets/hazegroupnet_architecture.png" width="90%" alt="HazeGroupNet architecture and DGRC module"/>
-</p>
-
-**Xiangyu Jia**, Zhibo Chen, Liping Mu, Yongjun Zhao, Xinpeng Zhang, Shaoxiang Ji, Shengyi Zhang.<br/>
-*Expert Systems with Applications*, Article 134438, available online 17 September 2026.<br/>
-[DOI: 10.1016/j.eswa.2026.134438](https://doi.org/10.1016/j.eswa.2026.134438) · [ScienceDirect](https://www.sciencedirect.com/science/article/pii/S0957417426033427) · [Code](https://github.com/jxy0413/HazeGroupNet)
-
-This work presents HazeGroupNet, a compact encoder--decoder for remote-sensing image dehazing. Its Tri-Receptive Block preserves local, medium-range, and contextual responses as native groups, while Dual-Cue Group Residual Calibration uses haze cues and decoder-conditioned group discrepancies to produce a prior-centered residual correction. The released Tiny, Small, and Large variants provide an accuracy--efficiency trade-off for remote-sensing image restoration.
-
-
-### Change-LISA: Language-Guided Reasoning for Remote Sensing Change Detection
-
-<p align="center">
-  <img src="image/change_lisa.png" width="90%" alt="Change-LISA overview"/>
-</p>
-
-**Xiangyu Jia**, Zhibo Chen, Shengyi Zhang, Xiaojing Xue.<br/>
-*IEEE Transactions on Geoscience and Remote Sensing*, Early Access, 2026.<br/>
-[DOI: 10.1109/TGRS.2026.3684817](https://doi.org/10.1109/TGRS.2026.3684817) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11482624) · [Code](https://github.com/jxy0413/changeLisa)
-
-This work studies instruction-conditioned remote sensing change detection, where a model produces change masks according to natural-language queries and suppresses false positives under counterfactual instructions. It introduces ReasonRS-110K and proposes Change-LISA, a parameter-efficient multimodal framework that combines a Siamese SAM encoder, explicit difference modeling, and an LLM-guided mask decoder.
+<a href="./assets/csganet-fig2.jpg"><img align="right" width="30%" src="./assets/csganet-fig2.jpg" alt="CSGANet architecture · Fig. 2"></a>
 
 ### CSGANet: Lightweight Channel-Split Group Attention for High-Resolution Remote Sensing Change Detection
 
-<p align="center">
-  <img src="image/csganet.png" width="90%" alt="CSGANet overview"/>
-</p>
+**Jia Xiangyu**, Chen Zhibo, Zhang Shengyi<br>
+*IEEE JSTARS* · 2026 · 19, 6907–6921
 
-**Xiangyu Jia**, Zhibo Chen, Shengyi Zhang.<br/>
-*IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing*, 2026, pp. 1-15.<br/>
-[DOI: 10.1109/JSTARS.2026.3659056](https://doi.org/10.1109/JSTARS.2026.3659056) · [IEEE Xplore](https://ieeexplore.ieee.org/document/11367786) · [Code](https://github.com/jxy0413/csganet)
+CSGANet combines local, directional, and global features to preserve boundaries in high-resolution change maps.
 
-This paper develops a compact Siamese architecture for remote sensing change detection. The method integrates channel-split group attention and adaptive path mixing to balance local, directional, and global context while preserving boundary details under a lightweight computational budget.
+[Paper](https://doi.org/10.1109/JSTARS.2026.3659056) &nbsp;·&nbsp; [Code](https://github.com/jxy0413/csganet) &nbsp;·&nbsp; [Fig. 2](./assets/csganet-fig2.jpg) &nbsp;·&nbsp; [BibTeX](./citations/csganet.bib)
 
-### 森林生态站大数据快速存储与索引方法
+<a href="./assets/change-lisa-fig2.jpg"><img align="right" width="30%" src="./assets/change-lisa-fig2.jpg" alt="Change-LISA architecture · Fig. 2"></a>
 
-<p align="center">
-  <img src="image/dashuju.png" width="90%" alt="Forest ecological station big data storage and indexing"/>
-</p>
+### Change-LISA: Language-Guided Reasoning for Remote Sensing Change Detection
 
-Fast Storage and Indexing Method of Big Data in Forest Ecological Station.<br/>
-王新阳, **贾相宇**, 陈志治, 崔晓晖, 许福.<br/>
-*农业机械学报* (*Transactions of the Chinese Society for Agricultural Machinery*), 2021, 52(8): 195-204.<br/>
-[DOI: 10.6041/j.issn.1000-1298.2021.08.019](https://doi.org/10.6041/j.issn.1000-1298.2021.08.019)
+**Jia Xiangyu**, Chen Zhibo, Zhang Shengyi, Xue Xiaojing<br>
+*IEEE TGRS* · 2026 · 64, 1–15 · Art. 3001415
 
-This study designs a Hadoop- and HBase-based storage framework for heterogeneous forest ecological station data, including images, videos, GIS data, and ecological indicators. It improves data distribution, RowKey-based retrieval, and secondary non-primary-key indexing with Elasticsearch.
+We test whether a model can locate a requested change and return an empty mask when that change is absent.
 
----
+[Paper](https://doi.org/10.1109/TGRS.2026.3684817) &nbsp;·&nbsp; [Code](https://github.com/jxy0413/changeLisa) &nbsp;·&nbsp; [ReasonRS-110K overview](https://github.com/jxy0413/changeLisa#reasonrs-110k) &nbsp;·&nbsp; [Fig. 2](./assets/change-lisa-fig2.jpg) &nbsp;·&nbsp; [BibTeX](./citations/change-lisa.bib)
 
-## Technical Expertise
+<a href="./assets/hazegroupnet-fig1.png"><img align="right" width="30%" src="./assets/hazegroupnet-fig1.png" alt="HazeGroupNet architecture · Fig. 1"></a>
 
-- **Programming:** Python, Java, Scala, SQL
-- **Machine Learning:** PyTorch, TensorFlow, Hugging Face, OpenCV, scikit-learn
-- **Remote Sensing & GIS:** GDAL, QGIS, Google Earth Engine
-- **Big Data Systems:** Hadoop, HBase, Spark, Flink, Kafka, Hive, Elasticsearch, ClickHouse
-- **Engineering Tools:** Git, Docker, Kubernetes, Linux, Jupyter
+### HazeGroupNet: Dual-cue residual calibration for native receptive-field groups in remote sensing image dehazing
 
-## Contact
+**Jia Xiangyu**, Chen Zhibo, Mu Liping, Zhao Yongjun, Zhang Xinpeng, Ji Shaoxiang, Zhang Shengyi<br>
+*Expert Systems with Applications* · 2027 · 334, 134438 · Online 17 Sep 2026
 
-<p>
-  <a href="mailto:jia_xiangyu@bjfu.edu.cn"><img src="https://img.shields.io/badge/Academic_Email-jia__xiangyu@bjfu.edu.cn-228B22?style=for-the-badge&logo=gmail&logoColor=white" alt="Academic Email"/></a>
-  <a href="mailto:jiaxiangyu@meituan.com"><img src="https://img.shields.io/badge/Work_Email-jiaxiangyu@meituan.com-FF6103?style=for-the-badge&logo=gmail&logoColor=white" alt="Work Email"/></a>
-</p>
+HazeGroupNet uses haze cues and decoder feedback to restore details at three spatial scales.
 
-<p align="left">
-  <img src="image/wechat.jpg" width="180" alt="WeChat QR code"/><br/>
-  <sub>WeChat: scan the QR code to connect.</sub>
-</p>
+[Paper](https://doi.org/10.1016/j.eswa.2026.134438) &nbsp;·&nbsp; [Code](https://github.com/jxy0413/HazeGroupNet) &nbsp;·&nbsp; [Weights](https://github.com/jxy0413/HazeGroupNet/tree/main/checkpoints) &nbsp;·&nbsp; [Fig. 1](./assets/hazegroupnet-fig1.png) &nbsp;·&nbsp; [BibTeX](./citations/hazegroupnet.bib)
 
----
+<a href="./assets/treesegformer3d-fig5.png"><img align="right" width="30%" src="./assets/treesegformer3d-fig5.png" alt="TreeSegFormer3D architecture · Fig. 5"></a>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=jxy0413&style=flat-square&color=228B22" alt="Profile views"/>
-</p>
+### TreeSegFormer3D: Query-Based Transformer Decoding for Individual Tree Instance Segmentation in Forest LiDAR Point Clouds
+
+Xue Xiaojing, Yang Li, Chen Zhibo, **Jia Xiangyu**<br>
+*IEEE JSTARS* · 2026 · 1–13 · Accepted
+
+TreeSegFormer3D assigns LiDAR points to individual trees using a query-based Transformer decoder.
+
+[Paper](https://doi.org/10.1109/JSTARS.2026.3758102) &nbsp;·&nbsp; [Fig. 5](./assets/treesegformer3d-fig5.png) &nbsp;·&nbsp; [BibTeX](./citations/treesegformer3d.bib)
+
+<a href="./assets/forest-fig1.jpg"><img align="right" width="30%" src="./assets/forest-fig1.jpg" alt="Forest monitoring architecture · Fig. 1"></a>
+
+### Fast Storage and Indexing Method of Big Data in Forest Ecological Station
+
+王新阳，**贾相宇**，陈志泊，崔晓晖，许福<br>
+*农业机械学报* · 2021 · 52(8), 195–204, 212
+
+We group images by site and time and index forest monitoring records so researchers can search by multiple criteria.
+
+[Paper](https://nyjxxb.ijournals.cn/jcsamen/article/abstract/20210819) &nbsp;·&nbsp; [PDF](https://nyjxxb.ijournals.cn/jcsamen/article/pdf/20210819) &nbsp;·&nbsp; [Fig. 1](./assets/forest-fig1.jpg) &nbsp;·&nbsp; [BibTeX](./citations/forest.bib)
+
+## Education & experience
+
+I earned my B.S. (2019) and M.S. (2022) at **Beijing Forestry University** and began my Ph.D. there in 2025. I work on applied AI and large-scale data systems at **Meituan** and previously worked at **Ant Group**.
+
+<details>
+<summary>Timeline & contact</summary>
+
+- **2025–present** &nbsp; Ph.D. student · Beijing Forestry University
+- **2025–present** &nbsp; Meituan · Applied AI and data systems
+- **2024–2025** &nbsp; Ant Group · Data systems
+- **2022–2024** &nbsp; Meituan · Data engineering
+- **2019–2022** &nbsp; M.S. · Beijing Forestry University
+- **2015–2019** &nbsp; B.S. · Beijing Forestry University
+
+[Academic email](mailto:jia_xiangyu@bjfu.edu.cn) &nbsp;·&nbsp; [Work email](mailto:jiaxiangyu@meituan.com) &nbsp;·&nbsp; [WeChat](https://github.com/jxy0413/jxy0413/blob/master/image/wechat.jpg)
+
+</details>
